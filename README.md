@@ -1,6 +1,57 @@
 # API Stand Tests - REST API Testing
 
-## ¿Qué·´ es esto?
+## What is this?
+This repository contains test cases and validations for a REST API, demonstrating backend testing skills, status code validation and JSON response verification.
+
+## Product / Functionality under test
+- REST API for stand/resource management
+- Endpoints for CRUD operations and response validations
+
+## Objective
+Validate that API endpoints respond correctly with expected status codes, data and formats, ensuring backend quality before frontend integration.
+
+## Scope
+**Included:**
+- Status code validation (200, 201, 400, 404, etc.)
+- JSON response structure verification
+- Test cases for critical endpoints
+- Input validation testing
+- Test case documentation
+
+**Not included:**
+- API performance testing (load testing)
+- Advanced security testing (authentication, complex authorizations)
+- Frontend integration testing
+
+## Artifacts in this folder
+| File | Description | Skill demonstrated |
+|---------|-------------|---------------------|
+| View full repository | API test cases and execution | Requests, Python, test design, API validation |
+
+## Key decisions
+- **Prioritized critical endpoints** that directly impact product functionality
+- **Focused on status code validation** because they are key indicators of API health and facilitate debugging
+- **Used Python + Requests** as they are lightweight, effective and widely used in the industry
+- **Documented test cases** to facilitate review and maintenance by other QAs
+
+## Results
+- Documented test cases for API endpoints
+- Status code and response structure validations implemented
+- Early backend bug detection before frontend integration
+- Coverage of basic positive and negative scenarios
+
+## What would I improve next?
+- Add load and performance testing with tools like locust or JMeter
+- Implement more robust JSON schema validations (jsonschema library)
+- Integrate with CI/CD for automatic execution on each deploy
+- Add authentication and authorization tests
+- Expand coverage to more endpoints and edge cases
+
+---
+
+# API Stand Tests - REST API Testing
+
+## ¿Que es esto?
 Este repositorio contiene casos de prueba y validaciones para una API REST, demostrando habilidades en testing de backend, validacion de status codes y verificacion de respuestas JSON.
 
 ## Producto / Funcionalidad bajo prueba
